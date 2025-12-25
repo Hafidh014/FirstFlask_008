@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flask POST sederhana</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+    <h2>Masukkan Nama Anda</h2>
+
+    <form method="post">
+        <input type="text" name="nama" placeholder="Masukkan nama Anda" required>
+        <br><br>
+        <button type="submit">Kirim</button>
+    </form>
+
+    {% if hasil %}
+        <p class="hasil">{{hasil}}</p>
+    {% endif %}
+</body>
+</html>
